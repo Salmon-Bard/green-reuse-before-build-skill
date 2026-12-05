@@ -1,0 +1,20 @@
+{
+  "name": "green-reuse-before-build-marketplace",
+  "owner": {
+    "name": "Sourour Al-khatib"
+  },
+  "plugins": [
+    {
+      "name": "green-reuse-before-build",
+      "source": "./",
+      "description": "Eco-conscious OSS discovery skill: find and rank Top 5 open-source apps that maximize requirement coverage and minimize AI code generation.",
+      "version": "1.0.0",
+      "keywords": [
+        "open-source",
+        "sustainability",
+        "green-ai",
+        "reuse"
+      ]
+    }
+  ]
+}
